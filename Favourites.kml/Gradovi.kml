@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Gradovi</name>
+  <Placemark>
+    <name>Park Šuma </name>
+    <description></description>
+    <Point><coordinates>15.2798515625,44.1247740625,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>

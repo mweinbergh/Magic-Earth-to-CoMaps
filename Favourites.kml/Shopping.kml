@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Shopping</name>
+  <Placemark>
+    <name>Zoocity Šibenik</name>
+    <description></description>
+    <Point><coordinates>15.9128809375,43.71302,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>
