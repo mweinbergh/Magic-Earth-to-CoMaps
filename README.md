@@ -1,6 +1,6 @@
 # Magic Earth to CoMaps / Organic Maps
 
-Converts favorites exported from the **Magic Earth** Android app into KML and KMZ files compatible with [CoMaps](https://comaps.app/) or [Organic Maps](https://organicmaps.app/).
+Converts favorites exported from the **Magic Earth** Android app into KML and KMZ files compatible with [CoMaps](https://omaps.app/) or [Organic Maps](https://organicmaps.app/).
 
 **License:** [MIT](LICENSE)
 
@@ -71,7 +71,7 @@ Delete and overwrite? (y/n):
 
 For import into CoMaps or Organic Maps, only the **.kmz** files are relevant. The **.kml** files are for informational purposes only and are human-readable (plain XML).
 
-The generated KMZ files can be imported directly into [CoMaps](https://comaps.app/) or [Organic Maps](https://organicmaps.app/).
+The generated KMZ files can be imported directly into [CoMaps](https://omaps.app/) or [Organic Maps](https://organicmaps.app/).
 
 ---
 
